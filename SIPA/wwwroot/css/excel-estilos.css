@@ -1,0 +1,683 @@
+﻿:root {
+	--excel-red: #CE3438;
+	--excel-dark: #333333;
+	--excel-dark-gray: #808080;
+	--excel-light-gray: #e6e6e6;
+	--excel-lighter-gray: #F0F0F0;
+	--excel-black: #000000;
+	--excel-white: #FFFFFF;
+	--excel-dark-red: #8B0000;
+	--excel-gray: rgba(0,0,0,.1);
+	--excel-very-light-gray: #f1f1f140;
+	--excel-green: #30C940;
+	--excel-white-transparent: rgba(255, 255, 255, 0.7);
+}
+
+
+
+.k-tabstrip > .k-tabstrip-items .k-item {
+	color: var(--excel-black) !important;
+}
+
+	.k-tabstrip > .k-tabstrip-items .k-item > :hover, :focus {
+		/*color: var(--excel-red) !important;*/
+	}
+
+.k-tabstrip-top > .k-tabstrip-items .k-item.k-state-active {
+	color: var(--excel-red) !important;
+	font-weight: bold !important;
+}
+
+.excel-font-color-green {
+	color: var(--excel-green) !important;
+}
+
+.excel-font-color-red {
+	color: var(--excel-red) !important;
+}
+
+.text-excel {
+	color: var(--excel-red) !important;
+}
+
+.text-excel-very-light-gray {
+	color: var(--excel-very-light-gray) !important;
+}
+
+.text-excel-lighter-gray {
+	color: var(--excel-lighter-gray) !important;
+}
+
+.btn-excel:hover {
+	color: var(--excel-white);
+	/*background-color: darkred;*/
+	border: var(--excel-white) 1px solid;
+	/*font-weight: bold;*/
+}
+
+.btn-excel {
+	color: var(--excel-white);
+	background-color: var(--excel-red);
+	border-color: var(--excel-dark-red);
+}
+
+.btn-excel-link {
+	color: var(--excel-white);
+	border: none;
+	background-color: inherit;
+}
+
+.btn-excel-dark:hover {
+	color: var(--excel-white);
+	font-weight: bold;
+}
+
+
+.btn-excel-dark {
+	color: var(--excel-white);
+	border: none;
+	background-color: var(--excel-dark) !important;
+}
+
+.btn-excel-dark-gray:hover {
+	color: var(--excel-white);
+	border: var(--excel-white) 1px solid;
+}
+
+.btn-excel-dark-gray {
+	color: var(--excel-white) !important;
+	border: none;
+	background-color: var(--excel-dark-gray) !important;
+	width: 110px !important;
+}
+
+.btn-excel-red {
+	color: var(--excel-white) !important;
+	border: none;
+	background-color: var(--excel-red) !important;
+	width: 100px !important;
+}
+
+.btn-excel-yellow {
+	color: black !important;
+	border: none;
+	background-color: #FFE655 !important;
+	width: 100px !important;
+}
+
+
+.btn-excel-white {
+	background-color: var(--excel-white);
+	border: var(--excel-light-gray);
+	color: var(--excel-dark);
+}
+
+	.btn-excel-white:hover {
+		font-weight: bold;
+	}
+
+.btn-excel-light-gray {
+	background-color: var(--excel-light-gray);
+	border: var(--excel-dark-gray);
+	color: var(--excel-red);
+}
+
+.btn-excel-very-light-gray {
+	background-color: var(--excel-very-light-gray) !important;
+	border: var(--excel-light-gray);
+	color: var(--excel-dark);
+}
+
+	.btn-excel-very-light-gray:hover {
+		font-weight: bold;
+	}
+
+.button-disabled:hover,
+.button-disabled {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+.badge-excel {
+	color: var(--excel-white);
+	background-color: var(--excel-red);
+}
+
+.text-excel-dark {
+	color: var(--excel-dark) !important;
+}
+
+.form-control {
+	content: '\f007';
+	font-family: Arial, 'Font Awesome\ 5 Free' !important;
+	font-weight: 600 !important;
+	border: var(--excel-gray) solid 1.5px;
+}
+
+.excel-body {
+	font-family: Arial !important;
+	background-color: white !important; /*var(--excel-lighter-gray) !important;*/
+}
+
+.bg-excel-dark {
+	background: var(--excel-dark);
+}
+
+.bg-excel-white {
+	background: var(--excel-white);
+}
+
+.bg-excel-very-light-gray {
+	background: var(--excel-very-light-gray);
+}
+
+.bg-excel-green {
+	background: var(--excel-green) !important;
+}
+
+.border-bottom-excel {
+	border-bottom: solid 1px var(--excel-red);
+}
+
+.custom-radio .custom-control-input:checked ~ .custom-control-label::before,
+.custom-radio .custom-control-input:checked ~ .custom-control-label::after {
+	background-color: var(--excel-red);
+	background-image: url(data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='%23fff'/%3E%3C/svg%3E);
+	border-radius: 55%;
+}
+
+.custom-checkbox .custom-control-input:checked ~ .custom-control-label::before,
+.custom-checkbox .custom-control-input:checked ~ .custom-control-label::after {
+	background-color: var(--excel-green);
+	background-image: url(data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='%23fff'/%3E%3C/svg%3E);
+	border-radius: 20%;
+}
+
+/* Estilos _LogoLayout: Layout para páginas recuperar contraseña y registrar usuario */
+
+.excel-hr-logo {
+	border-bottom: 1px solid var(--excel-lighter-gray);
+}
+
+/* Estilos Recuperar: Layout para páginas recuperar contraseña y registrar usuario */
+
+.excel-text-light-gray {
+	color: var(--excel-light-gray) !important;
+}
+
+.excel-text-white {
+	color: var(--excel-white);
+}
+
+.excel-font-size {
+	font-size: 15px;
+}
+
+.excel-line-through {
+	text-decoration: line-through !important;
+}
+
+.display-none {
+	display: none;
+}
+
+.container-fluid {
+	width: 90% !important;
+}
+
+.container-fluid-full {
+	position: fixed;
+	width: 100% !important;
+}
+
+.bg-excel-gray {
+	background-color: var(--excel-light-gray) !important;
+}
+
+.bg-excel-light-gray {
+	background-color: rgb(0,0,0,.09) !important;
+}
+
+.excel-text-gray {
+	color: var(--excel-light-gray) !important;
+}
+
+.excel-text-dark {
+	color: var(--excel-dark) !important;
+}
+
+.boton-imagen {
+	background: none;
+	color: inherit;
+	border: none;
+	padding: 0;
+	font: inherit;
+	cursor: pointer;
+	outline: inherit;
+}
+
+.bg-excel-lighter-gray {
+	background-color: #DCDBDB;
+}
+
+.bg-excel {
+	background-color: var(--excel-red) !important;
+}
+
+.w-max-content {
+	width: max-content !important;
+}
+
+.smaller {
+	font-size: 70%;
+	font-weight: 400;
+}
+
+input::-webkit-input-placeholder {
+	color: var(--excel-dark) !important;
+	opacity: 0.5 !important;
+	font-weight: 600 !important;
+}
+
+.alert-excel {
+	color: var(--excel-red) !important; /*white !important;*/
+	background-color: red !important; /*rgb(209,50,57)!important;*/
+	border-color: var(--excel-dark-red);
+	border-width: medium !important;
+}
+
+small,
+.small {
+	font-size: 80% !important;
+	font-weight: 400;
+}
+
+ul.no-bullets {
+	list-style-type: none; /* Remove bullets */
+	padding: 0; /* Remove padding */
+	margin: 0; /* Remove margins */
+}
+
+.imagen-filtro-invertir {
+	filter: invert(1);
+	opacity: 0.5;
+}
+
+.cursor-no-permitido {
+	cursor: not-allowed;
+}
+
+.border-excel-light-gray-medium {
+	border-style: solid;
+	border-color: darkgray; /*var(--excel-lighter-gray) !important;*/
+}
+
+.medium {
+	font-size: 90%;
+	font-weight: 400;
+}
+
+.input-group-text-excel {
+	background-color: white !important;
+	border-right: none !important;
+	border-right-color: white !important;
+	border-right-width: 0px !important;
+}
+
+.card-border-excel-left {
+	border-left: 6px solid var(--excel-red) !important;
+}
+
+.card-border-text-left {
+	margin-left: -2px;
+	position: absolute;
+	top: 25%;
+	margin-right: 30px !important;
+}
+
+.text-vertical {
+	transform: rotate(-180deg);
+	writing-mode: vertical-rl;
+	text-orientation: mixed;
+}
+
+.image-gray-out {
+	filter: grayscale(100%);
+	-moz-filter: grayscale(100%);
+	-ms-filter: grayscale(100%);
+	-o-filter: grayscale(100%);
+	filter: gray; /* IE6-9 */
+	-webkit-filter: grayscale(100%);
+}
+
+.image-ungray {
+	filter: grayscale(0%);
+	-moz-filter: grayscale(0%);
+	-ms-filter: grayscale(0%);
+	-o-filter: grayscale(0%);
+	filter: none; /* IE6-9 */
+	zoom: 1; /* needed to trigger "hasLayout" in IE if no width or height is set */
+	-webkit-filter: grayscale(0%);
+}
+
+.font-0 {
+	font-size: 0;
+}
+
+.icon-size-16 {
+	width: 16px;
+	height: 16px;
+}
+
+.icon-size-32 {
+	width: 32px;
+	height: 32px;
+}
+
+.icon-size-64 {
+	width: 64px;
+	height: 64px;
+}
+
+.bg-excel-white-transparent {
+	background: var(--excel-white-transparent);
+}
+
+.text-underline {
+	text-decoration: underline;
+}
+
+.rounded-rem-1 {
+	border-radius: 1rem;
+}
+
+.text-excel-dark-gray {
+	color: var(--excel-dark-gray);
+}
+
+@media (min-width: 992px) {
+	.container-height {
+		height: 78vh;
+	}
+
+	.overflow-lg-hidden {
+		overflow: hidden;
+	}
+}
+
+.text-multi-line {
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box !important;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	white-space: normal;
+}
+
+.border-excel {
+	border: 1px solid var(--excel-red);
+}
+
+/* --------------------------------------------- */
+
+.excel-borde-lados {
+	border-left: ridge;
+	border-right: ridge;
+}
+
+/* Portrait xs - no lo tiene bootstrap */
+@media (max-width: 576px) and (orientation: portrait) {
+	.img-tamano-xs-portrait {
+		width: 40px;
+		margin: auto;
+	}
+}
+
+/* Landscape xs - no lo tiene bootstrap */
+@media (max-width: 576px) and (orientation: landscape) {
+	.img-tamano-xs-landscape {
+		width: 60px;
+		margin: auto;
+	}
+}
+
+/* Landscape sm */
+@media (min-width: 576px) and (orientation: landscape) {
+	.img-tamano-sm-landscape {
+		width: 55px;
+		margin: auto;
+	}
+
+	.no-padding-left {
+		padding-left: 0 !important;
+	}
+
+	.no-padding-right {
+		padding-right: 0 !important;
+	}
+}
+
+/* Portrait and landscape md */
+@media (min-width: 768px) {
+	.img-tamano-md-port-land {
+		width: 60px;
+		margin: auto;
+	}
+}
+
+/* Portrait and landscape lg */
+@media (min-width: 992px) {
+	.img-tamano-lg-port-land {
+		width: 80px;
+		margin: auto;
+	}
+}
+
+/* Portrait and landscape xl */
+@media (min-width: 1200px) {
+	.img-tamano-xl-port-land {
+		width: 65px;
+		margin: auto;
+	}
+}
+
+.btn-outline-excel-white {
+	color: #f8f9fa !important;
+	border-color: #f8f9fa !important;
+}
+
+	.btn-outline-excel-white:hover {
+		color: #f8f9fa !important;
+		border-color: #f8f9fa !important;
+	}
+
+.excel-shadow-lg {
+	box-shadow: 0 1rem 3rem rgb(206 52 56 / 50%) !important;
+}
+
+.fitImagen {
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+
+.text-truncate-two-lines {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-line-clamp: 2; /* number of lines to show */
+	-webkit-box-orient: vertical;
+}
+
+body.excel-body.fondo-excel {
+	position: relative;
+	min-height: 100vh;
+	padding-bottom: 2.5rem;
+}
+
+.disabled-scheduler {
+	pointer-events: none;
+}
+
+.checkMultiseleccion {
+	font-weight: lighter !important;
+}
+
+
+.modalmediano {
+	width: 400px !important
+}
+
+.readOnly-blanco {
+	background-color: white;
+}
+
+.icon-red {
+	color: var(--excel-red) !important;
+}
+
+.icon-green {
+	color: var(--excel-green) !important;
+}
+
+.fuente-12 {
+	font-size: 12px !important;
+}
+
+/* Estilos para tabla de confirm Generar Quedan */
+
+#tblGenQuedan table, th, td {
+	padding: 5px;
+}
+
+#tblGenQuedan table {
+	border-spacing: 15px;
+}
+
+/* Fin estilos para tabla de confirm Generar Quedan */
+
+.btn-caf-pago {
+	width: 134px !important;
+}
+
+.negrita {
+	font-weight: bold;
+}
+
+.fuente-13 {
+	font-size: 13px !important;
+}
+
+.btn-soa-pago {
+	width: 150px !important;
+}
+
+.centrar-encabezado {
+	text-align: center !important;
+}
+
+.derecha-encabezado {
+	text-align: right !important;
+}
+
+.derecha {
+	text-align: right !important;
+}
+
+.sin-reg-padleft {
+	padding-left: 5px;
+}
+
+.underline-title:hover {
+	text-decoration: underline;
+}
+
+.quit-borde .form-control {
+	border: none !important;
+}
+
+.btn-adj-cotiz {
+	width: 124px !important;
+}
+
+.centrar-input {
+	margin: auto !important;
+	text-align: center;
+}
+
+
+
+/**************************** Estilos para dashboard  **********************************/
+.row-cards {
+	padding-right: 15px;
+	padding-left: 15px;
+	margin-bottom: 1%;
+}
+
+.col-cards {
+	background-color: var(--excel-white) !important;
+}
+
+.row-detail {
+	border-style: groove;
+	border-color: #DEDEDE;
+	height: 200px;
+	margin-top: 7%;
+	/*margin-right: -4%;*/
+	/*margin-left: -3%;*/
+}
+
+.row-nombreestado {
+	margin: auto !important;
+	margin-top: 25% !important;
+}
+
+.nombreestado-letra {
+	color: #9A7D7D !important;
+	font-weight: bold !important;
+}
+
+.row-numero-solicitudes {
+	margin: auto !important;
+	margin-bottom: 10% !important;
+}
+
+.numero-solicitudes-letra {
+	color: #433636 !important;
+	font-weight: bold !important;
+}
+
+.btn-excel-dashboard {
+	color: var(--excel-white) !important;
+	border: none;
+	background-color: #D43940 !important;
+	width: 110px !important;
+	font-weight: bold !important;
+	border-radius: 5px !important;
+}
+
+.row-btn-verdetalle {
+	margin: auto !important;
+	/*margin-bottom: 10% !important;*/
+}
+
+.img-dashboard {
+	height: 75%;
+	width: 75%;
+	margin-top: 25%;
+}
+
+.solicitudes {
+	padding-left: 3%;
+	color: #9A7D7D;
+	font-size: 25px;
+	font-weight: bold;
+}
+
+.total-solicitudes {
+	text-align: right;
+	padding-right: 3%;
+	color: #9A7D7D;
+	font-size: 25px;
+	font-weight: bold;
+}

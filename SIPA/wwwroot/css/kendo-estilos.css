@@ -1,0 +1,18 @@
+﻿.k-readonly {
+	color: gray;
+}
+
+.selected-value {
+	display: inline-block;
+	vertical-align: middle;
+	width: 24px;
+	height: 24px;
+	background-size: 100%;
+	margin-right: 5px;
+	border-radius: 50%;
+}
+
+.k-dropdown .k-dropdown-wrap.k-state-hover .k-dropdown .k-dropdown-wrap:hover .k-dropdowntree .k-dropdown-wrap .k-state-hover .k-dropdowntree .k-dropdown-wrap:hover {
+	border: var(--excel-gray) solid 1.5px!important;
+	background-color: white!important;
+}

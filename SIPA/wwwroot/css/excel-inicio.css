@@ -1,0 +1,71 @@
+﻿body {
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+}
+
+/* Banner en el footer de la página de inicio de sesión */
+
+/* Fondo para dispositivo móvil */
+@media (max-width: 991px) {
+    .excel-display-logo {
+        display: inline-flex;
+    }
+
+    .excel-app-text {
+        color: var(--excel-dark);
+    }
+
+    .transparent-jumbotron {
+        background: none;
+    }
+
+    html, body {
+        position: static;
+        height: 100vh;
+        width: 100vw;
+        overflow-y: scroll;
+    }
+
+    .excel-banner-login {
+        z-index: -1;
+        /*position: fixed;*/
+        background-size: 100% auto;
+        background-repeat: no-repeat;
+        background-image: url("../img/fondos/excel-bg-white.png");
+        /*background-position: initial;*/
+        /*background-attachment: scroll;*/
+    }
+}
+
+/* Fondo para desktop */
+@media (min-width: 992px) {
+    .excel-display-logo {
+        display: none;
+    }
+
+    .excel-app-text {
+        color: var(--excel-white);
+    }
+
+    .transparent-jumbotron {
+        background: var(--excel-white-transparent);
+        border-radius: .4rem;
+    }
+
+    .excel-banner-login {
+        width: 100vw;
+        /*height: 480px;*/
+        height: 105vh;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-image: url("../img/fondos/excel-bg-login-desktop.png");
+        background-position: center;
+    }
+}
+
+.fitImagen {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
